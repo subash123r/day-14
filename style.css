@@ -1,0 +1,238 @@
+body{
+   margin: 0;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.landing{
+   /* position: relative; */
+   
+       background:
+    linear-gradient(rgba(0,0,0,0.6),
+                    rgba(0,0,0,0.6)),
+    url(images/pexels-jankao-11318048.jpg);
+
+   background-size: cover;
+   background-position: center;
+     min-height: 100vh;
+   color: aliceblue;
+   
+}
+
+.landing a{
+   text-decoration: none;
+   color: rgb(228, 228, 63);
+}
+
+header{
+   position: sticky;
+   top: 0px;
+      z-index: 1000;
+   display: flex;
+   padding: 1rem;
+   background-color: rgb(66, 87, 87);
+   
+}
+
+.logo{
+   flex:3;
+   font-size: 1.25rem;
+}
+
+nav{
+   flex: 2;
+   display: flex;
+
+}
+
+nav a{
+   flex: 1;
+}
+nav a:hover{
+     color: antiquewhite;
+}
+
+.mainh{
+  position: relative;
+   display: flex;
+   flex-direction: column;
+   height: 50vh;
+   justify-content: center;
+   padding-left: 15px;
+   
+   
+}
+
+.h11{
+   display: flex;
+   justify-content: start;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   color: rgb(255, 0, 0);
+   font-size: xx-large;
+   font-weight: bold;
+   font-style: italic;
+   padding: 10px;
+}
+
+.h11 span{
+   color: wheat;
+}
+
+.h22{
+    display: flex;
+   justify-content: center;
+   color: gold;
+   padding-top: 5px;
+   font-style: italic;
+   padding: 10px;
+}
+
+.h33{
+   display: flex;
+   justify-content: end;
+
+   color: rgb(59, 219, 247);
+   padding-top: 5px;
+   font-style: italic;
+   padding: 10px;
+   
+}
+
+.button{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   position: absolute;
+   width: 150px;
+   height: 40px;
+   border-radius: 10px;
+   bottom:  20px;
+   background-color: rgb(21, 145, 145);
+   color: aliceblue;
+}
+
+.button:hover{
+   background-color: black;
+   color: beige;
+}
+
+
+.section1{
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+
+}
+
+.imgwidth img{
+   
+   /* padding-left: 10px; */
+   width: 268px;
+   height: 250px;
+   border-radius: 10px;
+   border: 2px solid rgb(127, 127, 255);
+   
+}
+
+
+.product-container{
+    display: flex;
+    flex-direction: row ;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 40px;
+    height: 100%;
+}
+
+.imgwidth{
+   
+   width: 280px;
+   background-color: rgb(6, 54, 54);
+   border-radius: 10px;
+   padding: 10px;
+  
+   
+}
+
+/* menu */
+.menuname{
+   display: flex;
+   justify-content: center;
+   /* font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+   font-style:italic;
+   font-size: xx-large;
+   color: rgb(201, 214, 19);
+
+}
+.menu{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      border: 2px solid rgb(243, 243, 189);
+     text-align: center;
+     margin-top: 0px;
+     
+}
+
+.menu-item{
+   padding: 10px;
+   border: 2px solid rgb(155, 131, 131);
+   margin: 10px;
+   border-radius: 5px;
+
+}
+
+.menu-item h3{
+      color: rgb(226, 223, 20);
+      font-style: italic;
+
+}
+
+.menu-item p{
+      color: rgb(20, 58, 226);
+      font-style: italic;
+      
+}
+
+.menu-item h4{
+      color: rgb(20, 226, 89);
+      font-style: italic;
+      
+}
+
+.footer2{
+   background-color: black;
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   height: 100px;
+}
+
+.follow{
+  background-color: black;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   height: 100px;
+   
+}
+
+@media (max-width: 768px){
+
+   .footer2{
+      flex-direction: column;
+      height: auto;
+      padding: 20px;
+      text-align: center;
+      gap: 10px;
+   }
+
+   .follow{
+      height: auto;
+      padding: 15px;
+      text-align: center;
+   }
+
+}
